@@ -1,0 +1,28 @@
+<!DOCTYPE html><html lang="vi"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Theo dõi hàng đã giữ và số còn bán được tại kho gạch Long Khánh | Làm Gọn Long Khánh</title>
+<meta name="description" content="Mô phỏng cách kho gạch Long Khánh tách riêng hàng đã giữ theo đơn và hàng còn bán được, tránh bán trùng và hết gạch giữa ca giao hàng.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Kho có nhiều loại gạch, có phải làm bảng cho từng loại?", "acceptedAnswer": {"@type": "Answer", "text": "Có, mỗi loại một dòng. Trong bản mô phỏng, khoảng 8–12 dòng là đủ cho một kho gạch cỡ nhỏ ở Long Khánh."}}, {"@type": "Question", "name": "Có kết nối với phần mềm bán hàng đang dùng không?", "acceptedAnswer": {"@type": "Answer", "text": "Bản mô phỏng không tích hợp sẵn với phần mềm bán hàng nào. Số liệu được nhập tay hoặc dán từ file xuất ra, chủ tiệm vẫn là người duyệt."}}, {"@type": "Question", "name": "Hàng giữ quá hạn thì xử lý thế nào cho khỏi mất khách?", "acceptedAnswer": {"@type": "Answer", "text": "Nhắn hỏi trước một lần, nếu khách không phản hồi thì nhả về tồn bán và ghi lại lý do để lần sau thương lượng cọc."}}]}</script>
+<style>
+body{font-family:-apple-system,BlinkMacSystemFont,sans-serif;background:#071B14;color:#F2FBF5;margin:0;padding:24px;line-height:1.6;}
+.wrap{max-width:780px;margin:0 auto;} .badge{display:inline-block;background:rgba(245,158,63,.18);border:1px solid #F59E3F;color:#F7B15C;padding:4px 12px;border-radius:999px;font-size:13px;font-weight:800;}
+h1{color:#BCE88B;line-height:1.25;} .box{background:#0E3326;border:1px solid #246D52;border-radius:14px;padding:18px;margin:18px 0;}
+.cta{display:inline-block;background:#F59E3F;color:#071B14;padding:12px 22px;border-radius:10px;font-weight:900;text-decoration:none;margin-right:10px;}
+.cta2{display:inline-block;border:1px solid #BCE88B;color:#BCE88B;padding:11px 18px;border-radius:10px;font-weight:700;text-decoration:none;}
+.faq{border-top:1px solid #246D52;padding-top:12px;margin-top:12px;}
+a{color:#BCE88B;}
+</style></head><body><div class="wrap">
+<p><a href="index.html">← Danh mục tình huống Làm Gọn Long Khánh</a></p>
+<span class="badge">TÌNH HUỐNG MÔ PHỎNG · Long Khánh</span>
+<h1>Theo dõi hàng đã giữ và số còn bán được tại kho gạch Long Khánh</h1>
+<p>Khách gọi giữ 200 viên gạch, hai hôm sau quay lại lấy nhưng hàng đã bán cho người khác. Hoặc thợ tới lấy mà kho không còn đủ số đã hứa. Với kho gạch ở Long Khánh, cái khó không phải đếm tồn mà là biết phần nào đã bị giữ và giữ cho ai.</p>
+<div class="box"><h2>Ví dụ mô phỏng (số liệu minh họa)</h2><p>Tình huống mô phỏng: kho gạch ở Long Khánh nhập 12.000 viên gạch ống, trong đó 3 đơn giữ chỗ chiếm 4.500 viên. Trước: chỉ ghi tồn 12.000, bán tới khi khách tới lấy mới phát hiện thiếu, phải hẹn lại 2 đơn. Sau (mô phỏng): bảng tách 2 dòng &quot;đã giữ 4.500&quot; và &quot;còn bán được 7.500&quot;, nhân viên nhìn một lần là biết mức bán tối đa trong ngày.</p></div>
+<div class="box"><h2>4 bước áp dụng gọn</h2><ol><li>Bước 1: Tách tồn kho thành hai con số: đã giữ theo đơn và còn bán được, cập nhật mỗi lần xuất.</li><li>Bước 2: Mỗi lần giữ hàng ghi rõ tên khách, số lượng, ngày hẹn lấy và người giữ.</li><li>Bước 3: Đặt hạn giữ mặc định (ví dụ 3 ngày), quá hạn thì hỏi lại khách trước khi nhả hàng về tồn bán.</li><li>Bước 4: Cuối ca đối chiếu số còn bán được với số đếm thực tế ở bãi, lệch là xử lý ngay.</li></ol></div>
+<div class="box"><h2>Câu hỏi thường gặp</h2><div class='faq'><h3>Kho có nhiều loại gạch, có phải làm bảng cho từng loại?</h3><p>Có, mỗi loại một dòng. Trong bản mô phỏng, khoảng 8–12 dòng là đủ cho một kho gạch cỡ nhỏ ở Long Khánh.</p></div><div class='faq'><h3>Có kết nối với phần mềm bán hàng đang dùng không?</h3><p>Bản mô phỏng không tích hợp sẵn với phần mềm bán hàng nào. Số liệu được nhập tay hoặc dán từ file xuất ra, chủ tiệm vẫn là người duyệt.</p></div><div class='faq'><h3>Hàng giữ quá hạn thì xử lý thế nào cho khỏi mất khách?</h3><p>Nhắn hỏi trước một lần, nếu khách không phản hồi thì nhả về tồn bán và ghi lại lý do để lần sau thương lượng cọc.</p></div></div>
+<div class="box">
+  <p><b>Muốn xem thử bản mô phỏng miễn phí?</b> Không cần gửi sổ sách hay dữ liệu khách thật — chủ tiệm luôn giữ quyền duyệt.</p>
+  <a class="cta" href="https://m.me/lamgonlongkhanh">💬 Nhắn GỌN qua Messenger</a>
+  <a class="cta2" href="https://www.facebook.com/lamgonlongkhanh/">Xem Fanpage Làm Gọn Long Khánh</a>
+</div>
+<p style="font-size:12px;color:#9BC5B1;">Lưu ý: Toàn bộ số liệu trên trang này là dữ liệu mẫu mô phỏng cho mục đích minh họa quy trình, không phải cam kết doanh thu hay tích hợp phần mềm bên thứ ba.</p>
+</div></body></html>
